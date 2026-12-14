@@ -1,0 +1,46 @@
+:root {color-scheme: light;}
+.stApp {background:radial-gradient(ellipse at 90% 0%,#e5ecf7 0,transparent 45%),#f1f3f6;color:#253448;}
+header[data-testid="stHeader"] {background:#f1f3f6dd;}
+.block-container {max-width:1550px;padding:1.4rem 2.6rem 3rem;}
+h1,h2,h3 {color:#17273d;letter-spacing:-.035em;}
+h2 {font-size:1.6rem!important;}
+.brandbar {display:flex;align-items:center;justify-content:space-between;padding:12px 0 22px;border-bottom:1px solid #d6dee8;margin-bottom:17px;}
+.brandbar strong {font-size:23px;color:#17273d;letter-spacing:-1px;}
+.brandbar strong::before {content:'◈';color:#2563eb;margin-right:12px;}
+.brandbar span {font:11px Consolas,monospace;color:#65768b;letter-spacing:.12em;}
+[role="radiogroup"] {gap:9px;padding:5px 0 16px;}
+[role="radiogroup"] label {padding:9px 12px;border:1px solid #d9e1ec;border-radius:7px;background:#ffffff;transition:background .2s;}
+[role="radiogroup"] label:hover {background:#e8efff;border-color:#2563eb;}
+[role="radiogroup"] label:has(input:checked) {background:#e7efff;border-color:#2563eb;}
+.hero {position:relative;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;gap:25px;align-items:center;padding:40px;margin:14px 0 28px;border:1px solid #d4deec;border-radius:16px;background:linear-gradient(120deg,#fffffff5,#e7edf9ee),repeating-linear-gradient(0deg,transparent,transparent 27px,#2563eb08 28px);}
+.hero h1 {font-size:clamp(32px,4vw,57px);font-weight:700;line-height:1.06;letter-spacing:-.05em;margin:18px 0;color:#17273d;}
+.hero h1 span {color:#2563eb;}
+.hero p {font-size:15px;line-height:1.8;color:#5d6e83;max-width:580px;}
+.eyebrow {font:10px Consolas,monospace;color:#2563eb;letter-spacing:.2em;}
+.hero-chips {display:flex;gap:8px;flex-wrap:wrap;margin-top:20px;}
+.hero-chips span {font:10px Consolas,monospace;color:#2957a2;border:1px solid #c7d6f0;background:#edf3ff;padding:7px 10px;border-radius:4px;}
+.circuit {background:#f8faff;border:1px solid #ccd8eb;border-radius:12px;padding:20px;box-shadow:0 0 45px #2563eb0b;}
+.circuit svg {width:100%;max-height:200px;}
+.circuit-footer {display:flex;justify-content:space-between;color:#60748c;font:9px Consolas,monospace;letter-spacing:.1em;border-top:1px solid #dae3ef;padding-top:14px;}
+[data-testid="stMetric"] {background:linear-gradient(145deg,#ffffff,#f7f9fc);border:1px solid #d5dfea;border-top:2px solid #2563eb;padding:22px;border-radius:10px;}
+[data-testid="stMetricValue"] {font-family:Consolas,monospace;font-size:2.1rem;color:#1c3658;}
+[data-testid="stMetricLabel"] {color:#62768c;}
+[data-testid="stForm"] {background:#ffffff;border:1px solid #d4dfec;padding:22px;border-radius:12px;}
+[data-testid="stTextInput"] input,[data-testid="stNumberInput"] input {background:#f5f7fb;color:#263950;}
+[data-baseweb="select"] > div {background:#f5f7fb;color:#263950;}
+.stButton button,.stDownloadButton button {background:#edf2fb;color:#23416b;border:1px solid #bdcde3;border-radius:6px;min-height:42px;}
+button[kind="primary"],button[kind="primaryFormSubmit"] {background:#2563eb;color:#ffffff;border:1px solid #2563eb;font-weight:700;}
+button:disabled {opacity:.4;}
+[data-testid="stTabs"] [role="tablist"] {border-bottom:1px solid #d4dfec;gap:20px;}
+[data-testid="stTabs"] [role="tab"] {color:#60748c;}
+[data-testid="stTabs"] [aria-selected="true"] {color:#2563eb;}
+[data-testid="stAlert"] {border-radius:8px;}
+[data-testid="stExpander"] {background:#ffffff;border-color:#d4dfec;}
+.feature-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0;}
+.feature {background:#ffffff;border:1px solid #d6dfeb;border-radius:10px;padding:24px;}
+.feature .number {font:10px Consolas,monospace;color:#2563eb;letter-spacing:.12em;}
+.feature h3 {font-size:18px;color:#243b59;margin:14px 0 8px;}
+.feature p {font-size:13px;line-height:1.8;color:#617389;}
+.footer {display:flex;justify-content:space-between;color:#728297;font:10px Consolas,monospace;gap:12px;}
+@media(max-width:850px) {.hero{grid-template-columns:1fr;padding:25px}.circuit{display:none}.feature-grid{grid-template-columns:1fr}.block-container{padding:1rem}.brandbar span{display:none}}
+@media(prefers-reduced-motion:reduce) {*{transition:none!important}}
